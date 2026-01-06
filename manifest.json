@@ -1,0 +1,22 @@
+{
+    "name": "YouTube to MP3 Converter",
+    "short_name": "YT2MP3",
+    "description": "Convert YouTube videos to high-quality MP3 audio files",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0f172a",
+    "theme_color": "#6366f1",
+    "orientation": "portrait-primary",
+    "scope": "/",
+    "icons": [
+        {
+            "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": ["utilities", "music"],
+    "lang": "en",
+    "dir": "ltr"
+}

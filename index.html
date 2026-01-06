@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Convert YouTube videos to MP3 audio files - Free and easy to use">
+    <meta name="theme-color" content="#6366f1">
+    <title>YouTube to MP3 Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+                </svg>
+                <h1>YouTube to MP3</h1>
+            </div>
+            <p class="tagline">Convert your favorite YouTube videos to high-quality MP3 audio</p>
+        </header>
+
+        <main>
+            <div class="converter-card">
+                <form id="converter-form">
+                    <div class="input-group">
+                        <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                        <input 
+                            type="url" 
+                            id="youtube-url" 
+                            placeholder="Paste YouTube URL here..." 
+                            required
+                            autocomplete="url"
+                        >
+                        <button type="submit" id="convert-btn">
+                            <span class="btn-text">Convert</span>
+                            <span class="btn-loader hidden"></span>
+                        </button>
+                    </div>
+                </form>
+
+                <div id="video-info" class="video-info hidden">
+                    <div class="video-preview">
+                        <img id="video-thumbnail" src="" alt="Video thumbnail">
+                        <span id="video-duration" class="duration-badge"></span>
+                    </div>
+                    <div class="video-details">
+                        <h3 id="video-title"></h3>
+                        <p id="video-channel"></p>
+                    </div>
+                </div>
+
+                <div id="quality-options" class="quality-options hidden">
+                    <label for="quality-select">Select Quality:</label>
+                    <select id="quality-select">
+                        <option value="320">320 kbps (Highest)</option>
+                        <option value="256">256 kbps (High)</option>
+                        <option value="128" selected>128 kbps (Standard)</option>
+                    </select>
+                    <button id="download-btn" class="download-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="7 10 12 15 17 10"/>
+                            <line x1="12" y1="15" x2="12" y2="3"/>
+                        </svg>
+                        Download MP3
+                    </button>
+                </div>
+
+                <div id="progress-container" class="progress-container hidden">
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                    <p id="progress-text">Converting...</p>
+                </div>
+
+                <div id="error-message" class="error-message hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <line x1="15" y1="9" x2="9" y2="15"/>
+                        <line x1="9" y1="9" x2="15" y2="15"/>
+                    </svg>
+                    <span id="error-text"></span>
+                </div>
+            </div>
+
+            <div class="features">
+                <div class="feature">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                    </svg>
+                    <h3>Fast Conversion</h3>
+                    <p>Convert videos to MP3 in seconds</p>
+                </div>
+                <div class="feature">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                    <h3>High Quality</h3>
+                    <p>Up to 320kbps audio quality</p>
+                </div>
+                <div class="feature">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                        <line x1="8" y1="21" x2="16" y2="21"/>
+                        <line x1="12" y1="17" x2="12" y2="21"/>
+                    </svg>
+                    <h3>Any Device</h3>
+                    <p>Works on all browsers</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>This tool is for personal use only. Please respect copyright laws.</p>
+            <p class="copyright">Hosted on GitHub Pages</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
